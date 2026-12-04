@@ -3,7 +3,7 @@ pandas>=2.2,<3
 scikit-learn>=1.5,<2
 xgboost>=2.1,<4; platform_system != "Linux"
 xgboost-cpu>=2.1,<4; platform_system == "Linux"
-fastapi>=0.115,<1
+fastapi==0.115.12
 uvicorn>=0.32,<1
 pydantic>=2.9,<3
 tzdata>=2024.2
